@@ -4,14 +4,14 @@ Educational Java project to learn automated unit testing with **JUnit 5** using 
 
 ## Objective
 
-- Implement a `Library` class to manage a collection of books
+- Implement a `BookCollection` class to manage a collection of books
 - Write comprehensive **JUnit 5** unit tests to verify behavior
 - Integrate JUnit using Maven or Gradle
 - Practice good testing practices: coverage of happy paths, edge cases, and invariants
 
 ## Statement Summary
 
-Create a `Library` class with these features:
+Create a `BookCollection` class with these features:
 
 - Add books to the collection
 - Get the full list of books (preserving insertion order)
@@ -39,9 +39,9 @@ books/
 ├── pom.xml
 └── src/
 ├── main/java/
-│   └── Library.java
+│   └── BookCollection.java
 └── test/java/
-└── LibraryTest.java
+└── BookCollectionTest.java
 ```
 
 ## Technologies Used
